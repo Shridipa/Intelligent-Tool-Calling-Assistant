@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+chromadb
+sentence-transformers
+beautifulsoup4
+python-multipart
+
+langchain
+langgraph
+langchain-openai
+ddgs
